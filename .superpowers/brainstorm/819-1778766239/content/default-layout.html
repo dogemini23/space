@@ -1,0 +1,66 @@
+<h2>기본 영상 레이아웃 — 1920×1080 (16:9)</h2>
+<p class="subtitle">YouTube 최적화 | 왼쪽: 앨범 커버 + 비주얼라이저 / 오른쪽: 가사</p>
+
+<div style="max-width: 900px; margin: 0 auto;">
+  <div class="mockup">
+    <div class="mockup-header">기본 레이아웃 (YouTube Music / Spotify 스타일)</div>
+    <div class="mockup-body" style="padding: 24px;">
+      <!-- 16:9 frame -->
+      <div style="aspect-ratio: 16/9; background: linear-gradient(135deg, #0a0a0a, #1a1a2e, #0a0a0a); border-radius: 8px; display: flex; overflow: hidden; position: relative;">
+
+        <!-- Left: Album Cover + Visualizer -->
+        <div style="width: 50%; display: flex; align-items: center; justify-content: center; position: relative;">
+          <!-- Audio Visualizer bars -->
+          <div style="position: absolute; bottom: 0; left: 0; right: 0; display: flex; align-items: flex-end; justify-content: center; gap: 3px; padding: 0 40px 30px; opacity: 0.6;">
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 15px;"></div>
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 35px;"></div>
+            <div style="width: 4px; background: #a78bfa; border-radius: 2px; height: 55px;"></div>
+            <div style="width: 4px; background: #a78bfa; border-radius: 2px; height: 80px;"></div>
+            <div style="width: 4px; background: #c4b5fd; border-radius: 2px; height: 95px;"></div>
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 70px;"></div>
+            <div style="width: 4px; background: #7c3aed; border-radius: 2px; height: 50px;"></div>
+            <div style="width: 4px; background: #7c3aed; border-radius: 2px; height: 85px;"></div>
+            <div style="width: 4px; background: #a78bfa; border-radius: 2px; height: 60px;"></div>
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 40px;"></div>
+            <div style="width: 4px; background: #c4b5fd; border-radius: 2px; height: 75px;"></div>
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 45px;"></div>
+            <div style="width: 4px; background: #7c3aed; border-radius: 2px; height: 30px;"></div>
+            <div style="width: 4px; background: #a78bfa; border-radius: 2px; height: 20px;"></div>
+            <div style="width: 4px; background: #8b5cf6; border-radius: 2px; height: 10px;"></div>
+          </div>
+
+          <!-- LP Album Cover -->
+          <div style="width: 280px; height: 280px; border-radius: 50%; background: linear-gradient(135deg, #1e1b4b, #312e81, #4338ca); border: 3px solid rgba(139,92,246,0.3); display: flex; align-items: center; justify-content: center; box-shadow: 0 0 60px rgba(139,92,246,0.2); position: relative;">
+            <!-- LP center hole -->
+            <div style="width: 30px; height: 30px; border-radius: 50%; background: #0a0a0a; border: 2px solid #333;"></div>
+            <!-- LP grooves -->
+            <div style="position: absolute; inset: 20px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.05);"></div>
+            <div style="position: absolute; inset: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.05);"></div>
+            <div style="position: absolute; inset: 60px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.05);"></div>
+            <!-- Album art hint -->
+            <div style="position: absolute; inset: 70px; border-radius: 50%; background: linear-gradient(45deg, #4338ca, #6d28d9, #7c3aed); opacity: 0.5;"></div>
+          </div>
+        </div>
+
+        <!-- Right: Lyrics -->
+        <div style="width: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 40px; gap: 8px;">
+          <!-- Previous lyric (dimmed) -->
+          <div style="color: rgba(255,255,255,0.3); font-size: 16px; text-align: center;">어두운 밤하늘 별을 보며</div>
+
+          <!-- Current lyric (highlighted) -->
+          <div style="color: #fff; font-size: 24px; font-weight: 700; text-align: center; text-shadow: 0 0 30px rgba(139,92,246,0.6); padding: 12px 0;">지금 흐르는 가사 라인</div>
+
+          <!-- Next lyric (dimmed) -->
+          <div style="color: rgba(255,255,255,0.2); font-size: 16px; text-align: center;">다음 줄 미리보기</div>
+        </div>
+      </div>
+
+      <!-- Layout controls hint -->
+      <div style="display: flex; gap: 12px; margin-top: 16px; justify-content: center; flex-wrap: wrap;">
+        <div style="background: #2a2a3e; padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #888;">📦 요소 드래그로 위치 이동</div>
+        <div style="background: #2a2a3e; padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #888;">🔄 앨범 커버 / 가사창 크기 조절</div>
+        <div style="background: #2a2a3e; padding: 6px 12px; border-radius: 6px; font-size: 12px; color: #888;">👁 요소 표시/숨기기 토글</div>
+      </div>
+    </div>
+  </div>
+</div>

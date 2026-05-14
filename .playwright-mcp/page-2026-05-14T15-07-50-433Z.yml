@@ -1,0 +1,32 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - button "↑ 1. Upload" [ref=e5]:
+          - generic [ref=e6]: ↑
+          - generic [ref=e7]: 1. Upload
+        - button "◷ 2. Timing" [ref=e8]:
+          - generic [ref=e9]: ◷
+          - generic [ref=e10]: 2. Timing
+        - button "◈ 3. Theme" [ref=e11]:
+          - generic [ref=e12]: ◈
+          - generic [ref=e13]: 3. Theme
+        - button "↓ 4. Render" [ref=e14]:
+          - generic [ref=e15]: ↓
+          - generic [ref=e16]: 4. Render
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - heading "New Project" [level=2] [ref=e22]
+        - paragraph [ref=e23]: 음원과 가사를 업로드하여 시작하세요
+      - generic [ref=e24]:
+        - generic [ref=e25]: Audio File
+        - generic [ref=e27] [cursor=pointer]:
+          - generic [ref=e28]: ↑
+          - generic [ref=e29]: MP3, WAV 파일을 드래그하거나 클릭
+      - generic [ref=e30]:
+        - generic [ref=e31]: Lyrics
+        - textbox "가사를 줄바꿈으로 입력하세요..." [ref=e32]
+      - button "Next →" [disabled] [ref=e33]
+  - button "Open Next.js Dev Tools" [ref=e39] [cursor=pointer]:
+    - img [ref=e40]
+  - alert [ref=e43]

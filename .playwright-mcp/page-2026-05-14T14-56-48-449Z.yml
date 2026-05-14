@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "새 프로젝트" [level=2] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]: 음원 파일
+      - generic [ref=e7] [cursor=pointer]: MP3, WAV 파일을 드래그하거나 클릭
+    - generic [ref=e8]:
+      - generic [ref=e9]: 가사
+      - textbox "가사를 줄바꿈으로 입력하세요..." [ref=e10]
+    - button "다음" [disabled] [ref=e11]
+  - button "Open Next.js Dev Tools" [ref=e17] [cursor=pointer]:
+    - img [ref=e18]

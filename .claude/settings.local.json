@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash \"C:/Users/doder/.claude/plugins/cache/claude-plugins-official/superpowers/5.1.0/skills/brainstorming/scripts/start-server.sh\" --project-dir \"c:/Users/doder/OneDrive/Desktop/ai\")",
+      "Skill(superpowers:writing-plans)",
+      "Skill(superpowers:writing-plans:*)",
+      "Skill(superpowers:subagent-driven-development)",
+      "Skill(superpowers:subagent-driven-development:*)",
+      "Bash(npm install *)",
+      "Bash(node -e \"const p = require\\('./package.json'\\); console.log\\('zustand:', p.dependencies.zustand\\); console.log\\('@ffmpeg/ffmpeg:', p.dependencies['@ffmpeg/ffmpeg']\\); console.log\\('@ffmpeg/util:', p.dependencies['@ffmpeg/util']\\);\")",
+      "Bash(echo \"exit: $?\")",
+      "Bash(npx next *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/editor)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_take_screenshot",
+      "mcp__plugin_playwright_playwright__browser_evaluate",
+      "Bash(grep -n \"새 프로젝트\\\\|다음\\\\|음원 파일\\\\|가사$\\\\|속성\\\\|렌더링\" \"c:/Users/doder/OneDrive/Desktop/ai/frontend/app/editor/page.tsx\" \"c:/Users/doder/OneDrive/Desktop/ai/frontend/components/PropertyPanel.tsx\" \"c:/Users/doder/OneDrive/Desktop/ai/frontend/components/RenderPanel.tsx\" \"c:/Users/doder/OneDrive/Desktop/ai/frontend/components/CanvasEditor.tsx\")"
+    ]
+  }
+}
